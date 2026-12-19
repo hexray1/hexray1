@@ -33,6 +33,7 @@ Solo founder building and shipping AI products end to end — ⚖️ legal techn
 
 | 🚀 Product | 💡 What it does | 🌐 Live |
 |---|---|---|
+| 👑 **Dvelx AI** | **Priority #1** — multi-tenant AI SaaS platform: AI agents, automation, business tools | [dvelxai.vercel.app](https://dvelxai.vercel.app) |
 | ⚖️ **KanoonAI** | Free, guest-only legal documents for India — **200 document types, 79 languages**, for people who cannot afford a lawyer | [kanoonainew.vercel.app](https://kanoonainew.vercel.app) |
 | 📜 **kanoon-open-templates** | Public **MIT-licensed** Indian legal template library — open for any developer or legal-aid project | [GitHub](https://github.com/hexray1/kanoon-open-templates) |
 | 🧭 **FreeAtlas** | Verified directory of free deals, startup credits and referral offers | [freeatlas.vercel.app](https://freeatlas.vercel.app) |
