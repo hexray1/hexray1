@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=PANKACH%20RAY&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Founder%20%26%20CEO%20%C2%B7%20INFINEX%20%C2%B7%20Building%20AI%20for%20the%20World&descAlignY=58&descSize=20" width="100%"/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=2600&pause=900&color=38BDF8&center=true&vCenter=true&width=760&lines=AI+Infrastructure+Architect;Solo+Founder+%C2%B7+25+Products+Shipped;725+Certifications+Earned;One+Founder.+Every+Intelligence.)](https://infinexai.vercel.app)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=2600&pause=900&color=38BDF8&center=true&vCenter=true&width=760&lines=AI+Infrastructure+Architect;Solo+Founder+%C2%B7+25+Products+Shipped;725+Certifications+Earned;One+Founder.+Every+Intelligence.)](https://infinexai.vercel.app)
 
 [![Website](https://img.shields.io/badge/🌐_INFINEX-infinexai.vercel.app-0A66C2?style=for-the-badge)](https://infinexai.vercel.app)
 [![Dvelx](https://img.shields.io/badge/👑_DVELX_AI-dvelxai.vercel.app-6C3483?style=for-the-badge)](https://dvelxai.vercel.app)
@@ -16,6 +16,8 @@
 ![AI](https://img.shields.io/badge/🤖_AI-Agents_%C2%B7_LLMs_%C2%B7_Automation-111827?style=flat-square)
 ![Open Source](https://img.shields.io/badge/🔓_OPEN-Source_Maintainer-B9770E?style=flat-square)
 ![Certificates](https://img.shields.io/badge/🎖️_725-Certifications-B9770E?style=flat-square)
+![Profile Views](https://komarev.com/ghpvc/?username=hexray1&style=for-the-badge&color=6C3483&label=👁️+PROFILE+VIEWS)
+
 
 </div>
 
@@ -105,6 +107,27 @@
 
 ![Followers](https://img.shields.io/github/followers/hexray1?style=for-the-badge&logo=github&label=👥%20Followers&color=0A66C2)
 ![Stars](https://img.shields.io/github/stars/hexray1?style=for-the-badge&logo=github&label=⭐%20Stars&color=B9770E)
+
+</div>
+
+---
+
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=4&width=100%25" width="100%"/>
+
+### 🐍 Contribution Snake
+
+<img src="https://raw.githubusercontent.com/hexray1/hexray1/output/github-contribution-grid-snake-dark.svg" width="100%"/>
+
+### 📅 Contribution Calendar
+
+<img src="https://ghchart.rshah.org/38BDF8/hexray1" width="100%"/>
+
+### 💭 Quote of the Day
+
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" width="80%"/>
 
 </div>
 
