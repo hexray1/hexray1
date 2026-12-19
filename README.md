@@ -69,6 +69,34 @@ Solo founder building and shipping AI products end to end — ⚖️ legal techn
 
 ---
 
+## 🎖️ Certifications — 725 Earned
+
+<div align="center">
+
+![Certificates](https://img.shields.io/badge/🎖️_725-Certificates_Earned-B9770E?style=for-the-badge)
+![Microsoft](https://img.shields.io/badge/Microsoft_Level-12-00A4EF?style=for-the-badge&logo=microsoft&logoColor=white)
+![Meta](https://img.shields.io/badge/Meta_Blueprint-50_Badges-0081FB?style=for-the-badge&logo=meta&logoColor=white)
+
+</div>
+
+| 🏢 Issuer | 🎖️ Earned | ⭐ Highlights |
+|---|---|---|
+| 🪟 **Microsoft Learn** | 205 badges · 57 trophies · **Level 12** | Azure AZ-104 & AI-200 theory complete |
+| ♾️ **Meta Blueprint** | 50 badges | Marketing & AI product skills |
+| 📈 **Semrush Academy** | 32 certificates | Full catalogue complete |
+| 🧠 **Cognitive Class (IBM)** | 26 certificates | AI, data science, cloud |
+| 🤖 **Claude Academy (Anthropic)** | 17 certificates | Applied AI & agents |
+| 🎓 **Saylor Academy** | 15 certificates | Computer science catalogue |
+| ☁️ **Salesforce Trailhead** | 11 badges | CRM & Agentblazer path |
+| 🧡 **HubSpot Academy** | 4 exam certificates | Social Media II, Content Hub, Salesforce Integration, Email Marketing |
+| 🏦 **Forage** | 4 certificates | H2 Ventures VC, AIG Claims, AIG Underwriting, AIG Actuarial |
+| 🔐 **Cisco** | Junior Cybersecurity Analyst | Final exam **100/100** |
+| 🇮🇳 **MyGov India** | 24 quiz certificates | National-level competitions |
+
+📋 **246 certificates listed on [LinkedIn](https://www.linkedin.com/in/pankachray)** — full record available there.
+
+---
+
 ## 📈 GitHub
 
 <div align="center">
