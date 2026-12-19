@@ -55,7 +55,7 @@
 
 ---
 
-## 😈💀 THE GODFATHER OF EVERYTHING — 2040
+## 😈💀 THE GODFATHER OF EVERYTHING
 
 <div align="center">
 
@@ -106,7 +106,7 @@
 
 <div align="center">
 
-![2040](https://img.shields.io/badge/🚀_2040-Ready-000000?style=for-the-badge)
+![Everything](https://img.shields.io/badge/♾️_EVERYTHING-All_In_One-000000?style=for-the-badge)
 ![Number One](https://img.shields.io/badge/👑_%231-Better_Than_Better-6C3483?style=for-the-badge)
 ![Godfather](https://img.shields.io/badge/😈_GODFATHER-Level-641E16?style=for-the-badge)
 ![Worldwide](https://img.shields.io/badge/🌍_WORLDWIDE-Everywhere-154360?style=for-the-badge)
